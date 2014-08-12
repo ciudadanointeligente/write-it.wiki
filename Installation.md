@@ -19,7 +19,7 @@ Troubleshooting
 
 In debian/ubuntu we found that sometimes we get the following error 
 
-``
+`fatal error: pyconfig.h: No such file or directory`
 
 And we solved it by running:
 
