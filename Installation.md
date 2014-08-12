@@ -16,7 +16,7 @@ Install the requirements
 
 Troubleshooting
 ===============
-
+1 - Missing python-dev
 In debian/ubuntu we found that sometimes we get the following error 
 
 `fatal error: pyconfig.h: No such file or directory`
@@ -24,3 +24,9 @@ In debian/ubuntu we found that sometimes we get the following error
 And we solved it by running:
 
 `sudo apt-get install python-dev`
+
+2 - Missing kombu and billiard
+
+Sometimes kombu is missing and you can install it manually with the following command
+
+`pip install kombu billiard`
