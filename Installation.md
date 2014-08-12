@@ -11,3 +11,16 @@ Install the requirements
 `pip install -r requirements.txt`
 
 (I think I missed half of the commands but that is sort of close)
+
+
+
+Troubleshooting
+===============
+
+In debian/ubuntu we found that sometimes we get the following error 
+
+``
+
+And we solved it by running:
+
+`sudo apt-get install python-dev`
