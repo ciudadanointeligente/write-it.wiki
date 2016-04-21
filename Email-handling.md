@@ -49,13 +49,13 @@ Create a file with the name of the domain in our case this will be writeit.ciuda
 
 With the content
 
-`
+```
 
 * : ubuntu@localhost
 local_part_suffix = +* : -*
 local_part_suffix_optional
 
-`
+```
 We modified the file `/etc/exim4/conf.d/main/01_exim4-config_listmacrosdefs` where we replaced 
 `domainlist` with `domainlist local_domains = @:localhost:dsearch;/etc/exim4/virtual`
 
