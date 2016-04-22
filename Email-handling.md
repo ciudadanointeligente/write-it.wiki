@@ -63,7 +63,7 @@ We modified the file `/etc/exim4/conf.d/main/01_exim4-config_listmacrosdefs` whe
 
 We created the file `/etc/exim4/conf.d/router/350_exim4-config_vdom_aliases` with the content:
 
-`
+```
 vdom_aliases:
       driver = redirect
       allow_defer
@@ -74,7 +74,7 @@ vdom_aliases:
       pipe_transport   = address_pipe
       file_transport   = address_file
       no_more
-`
+```
 
 Then restarted:
 
